@@ -1,4 +1,0 @@
-      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
-      447       1     447       7000  ?         197609 22:25:20 /usr/bin/mintty
-      448     447     448       1808  pty0      197609 22:25:21 /usr/bin/bash
-      478     448     478      18384  pty0      197609 22:26:21 /usr/bin/PS

@@ -7,6 +7,7 @@ const navLinks = [
   { label: "Founder", href: "#founder" },
   { label: "Objectives", href: "#objectives" },
   { label: "Focus Areas", href: "#focus" },
+  { label: "Gallery", href: "#gallery" },
   { label: "Donate", href: "#donate" },
   { label: "Contact", href: "#contact" },
 ];

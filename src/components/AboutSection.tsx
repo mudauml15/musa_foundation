@@ -1,3 +1,5 @@
+import aboutImg from "@/assets/about-children.jpg";
+
 const AboutSection = () => {
   return (
     <section id="about" className="section-padding bg-background">
@@ -9,7 +11,17 @@ const AboutSection = () => {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12 items-start">
+        <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+          <div className="rounded-2xl overflow-hidden shadow-xl">
+            <img
+              src={aboutImg}
+              alt="Children learning in a classroom"
+              className="w-full h-full object-cover"
+              loading="lazy"
+              width={1024}
+              height={680}
+            />
+          </div>
           <div className="space-y-5 text-muted-foreground leading-relaxed">
             <p>
               The Musa Zondo Legacy Foundation was established out of a deep burden for children growing up in marginalized communities where poverty, instability, and lack of access to education continue to limit their future.
@@ -21,7 +33,10 @@ const AboutSection = () => {
               The foundation is Christian-focused, grounded in the values of love, compassion, service, and integrity. It was founded by Musa Zondo, a Christian minister gifted in preaching, spiritual healing, and pastoral guidance.
             </p>
           </div>
-          <div className="space-y-5 text-muted-foreground leading-relaxed">
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+          <div className="space-y-5 text-muted-foreground leading-relaxed md:order-1">
             <p>
               Beyond meeting educational needs, the foundation serves as an instrument of evangelism and outreach, offering children spiritual guidance, moral grounding, and hope rooted in Christian faith.
             </p>
@@ -34,7 +49,7 @@ const AboutSection = () => {
           </div>
         </div>
 
-        <div className="mt-16 grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 gap-8">
           <div className="bg-cream rounded-2xl p-8 border-l-4 border-heart-red">
             <h3 className="text-lg font-heading font-bold text-foreground mb-3">Our Vision</h3>
             <p className="text-muted-foreground">
