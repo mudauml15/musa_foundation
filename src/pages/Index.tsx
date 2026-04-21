@@ -3,6 +3,7 @@ import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import FounderSection from "@/components/FounderSection";
 import ObjectivesSection from "@/components/ObjectivesSection";
+import GoalsSection from "@/components/GoalsSection";
 import FocusAreasSection from "@/components/FocusAreasSection";
 import GallerySection from "@/components/GallerySection";
 import DonateSection from "@/components/DonateSection";
@@ -16,6 +17,7 @@ const Index = () => {
       <AboutSection />
       <FounderSection />
       <ObjectivesSection />
+      <GoalsSection />
       <FocusAreasSection />
       <GallerySection />
       <DonateSection />
